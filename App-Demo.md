@@ -11,6 +11,10 @@ https://20201111t042308-dot-abstract-plane-295309.wl.r.appspot.com/
 
 
 **Demonstration**
+Here is a gif of the application working:
+
+![ezgif com-gif-maker](https://user-images.githubusercontent.com/32559986/98888758-67f31e00-244d-11eb-9cc3-92eae2b52780.gif)
+
 
 Here are the screenshots of the application:
 
