@@ -23,4 +23,9 @@ Here are the screenshots of the application:
 ![Screen Shot 2020-11-11 at 6 19 24 PM](https://user-images.githubusercontent.com/12026879/98887234-77249c80-244a-11eb-897a-05a0bfdb7114.png)
 
 
+**State of System**
+
+As specified in the class, we used Java Servlet to build this app. The app is fully operating and has no issues.
+
+
 
